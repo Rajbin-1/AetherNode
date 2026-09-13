@@ -1,0 +1,26 @@
+# Node & Web
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+build/
+
+# Binaries & Downloaded Models (downloaded automatically on first run)
+bin/
+models/
+*.part
+*.gguf
+active_api_key.txt
+
+# Archives
+*.zip

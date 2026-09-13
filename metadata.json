@@ -1,0 +1,6 @@
+{
+  "name": "AetherNode - Offline Local AI Gateway",
+  "description": "Desktop-first offline local AI gateway with dynamic model registry, llama-server orchestration, network discovery, and OpenAI-compatible proxy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
