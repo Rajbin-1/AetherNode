@@ -1,10 +1,10 @@
-# AetherNode — Universal Offline AI Gateway & Sharing Platform
+# AetherNode: Universal Offline AI Gateway & Sharing Platform
 
 AetherNode is a lightweight, zero-cloud desktop gateway and web platform that wraps local inference engines (`llama-server`, GGUF models), auto-discovers network adapters (LAN, loopback, direct P2P link-local Ethernet, router-free Mobile Hotspot), enables remote Cloudflare HTTPS tunnels, generates secure local Bearer tokens, and routes standard OpenAI-compatible requests to any device.
 
 ---
 
-## ⚡ 1-Click Launch
+## 1-Click Launch
 
 ### On Windows:
 Double-click `start_aethernode.bat` (or run `python main.py`).
@@ -16,7 +16,7 @@ The launcher will verify dependencies, start the unified FastAPI gateway on port
 
 ---
 
-## 🌟 Core Sharing Features
+## Core Sharing Features
 
 ### 1. Direct Router-Free Mobile Hotspot (P2P Wi-Fi)
 Share your local LLM with your phone or a nearby laptop with **zero internet** and **no Wi-Fi router**:
@@ -38,7 +38,7 @@ Connect an Ethernet cable directly between two computers:
 
 ---
 
-## 📁 Package Directory Structure
+## Package Directory Structure
 
 ```text
 aethernode/
@@ -71,7 +71,7 @@ aethernode/
 
 ---
 
-## 🔌 Using with OpenAI Clients
+## Using with OpenAI Clients
 
 Use any standard OpenAI SDK, cURL, or third-party frontend (LibreChat, OpenWebUI, Continue.dev, Cursor, Obsidian):
 
